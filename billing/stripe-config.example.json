@@ -1,0 +1,26 @@
+{
+  "academy": "GraphQL & API Design Academy",
+  "slug": "graphql-api-academy",
+  "mode": "prelaunch",
+  "currencies": {
+    "hu": "HUF",
+    "en": "USD",
+    "zh": "CNY"
+  },
+  "products": {
+    "pro_builder": {
+      "monthly_price_id": "price_graphql-api-academy_pro_mo",
+      "annual_price_id": "price_graphql-api-academy_pro_yr"
+    },
+    "team_academy": {
+      "monthly_price_id": "price_graphql-api-academy_team_mo",
+      "annual_price_id": "price_graphql-api-academy_team_yr",
+      "min_seats": 5
+    }
+  },
+  "promo_codes": [
+    "GQLLAUNCH25",
+    "BUDAPEST2026",
+    "NGDALLACCESS"
+  ]
+}
